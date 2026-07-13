@@ -2,17 +2,26 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 스마트폰 화면 확대 방지 (진짜 앱처럼 터치 반응) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>출석 조회</title>
+  
+  <!-- 홈 화면 아이콘 설정 -->
+  <link rel="apple-touch-icon" href="icon.png"> <!-- 아이폰(iOS)용 아이콘 -->
+  <link rel="icon" href="icon.png"> <!-- 안드로이드 및 일반 브라우저용 아이콘 -->
+  
+  <!-- 진짜 앱처럼 브라우저 UI 숨기기 -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#ffffff">
+
   <style>
-    /* 여백을 완전히 없애고 스크롤바를 숨겨 앱처럼 보이게 함 */
-    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #ffffff; }
     iframe { width: 100%; height: 100%; border: none; }
   </style>
 </head>
 <body>
-  <!-- Apps Script URL을 아래 src에 넣습니다 -->
+  <!-- 아래에 Apps Script 웹앱 URL을 입력하세요 -->
   <iframe src="https://script.google.com/macros/s/AKfycbyQRwnO-dTNjbO6xWKyW-EYPVFSUmzvWfMFYh4LI94nqO0QV42S54GMjOhpt6BPHkgA/exec"></iframe>
 </body>
 </html>
-
